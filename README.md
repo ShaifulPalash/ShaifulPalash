@@ -133,18 +133,32 @@ My engineering experience strengthened my analytical thinking, problem-solving, 
 
 ---
 
-## Certifications
+## Certifications & Professional Courses
 
-- AI & ML Engineering Bootcamp — Ostad
-- Data Science & Machine Learning with Python — Ostad
-- Machine Learning with Python — IBM
-- Data Analysis with Python — IBM
-- Data Visualization with Python — IBM
-- Python for Data Science — IBM
-- SQL and Relational Databases 101 — IBM
-- Data Science Methodology — IBM
-- Data Science Tools — IBM
-- Data Science 101 — IBM
+### AI, Data Science & Machine Learning
+
+1. [AI Engineering Bootcamp](https://ostad.app/share/certificate/c50199-shaiful-islam)
+2. [Data Science & Machine Learning with Python](https://ostad.app/share/certificate/c48695-shaiful-islam)
+3. [Machine Learning with Python](https://courses.cognitiveclass.ai/certificates/6dc3e55b279f4150b9fd1dbae811d9cb)
+4. [Data Analysis with Python](https://courses.cognitiveclass.ai/certificates/cd1a7851fd564a4382c22f1511062f3d)
+5. [Data Visualization with Python](https://courses.cognitiveclass.ai/certificates/4f80ad154d8448fa94518acd6d58433f)
+6. [Data Science Methodology](https://courses.cognitiveclass.ai/certificates/4e7f9c210b794e48825e4a14e2712729)
+7. [Data Science Tools](https://courses.cognitiveclass.ai/certificates/9711b1346a6344148af91b63cb520f55)
+8. [Data Science 101](https://courses.cognitiveclass.ai/certificates/a9787f4d5ddc49ebb66d117e74d1d3c9)
+
+### Python Programming & Development
+
+9. [Python for Everybody Specialization](https://coursera.org/share/e4429dd3bc0ab51dbc61a7720a8dc848)
+10. [Programming for Everybody (Getting Started with Python)](https://coursera.org/share/0aa6a6ea1ec6b8fe0f0c0a6725f5d6f4)
+11. [Python Data Structures](https://coursera.org/share/83f6c7d5301e5925772822391d803e80)
+12. [Using Python to Access Web Data](https://coursera.org/share/41a3dc2b0890887dfcc0513a06ddd1b0)
+13. [Using Databases with Python](https://coursera.org/share/a6f3f6c495d5e4bef55ef194f31b7bc9)
+14. [Capstone: Retrieving, Processing, and Visualizing Data with Python](https://coursera.org/share/964af84b9fda1fe96eeee6993590bdcb)
+15. [Python 101 for Data Science](https://courses.cognitiveclass.ai/certificates/a88ec8b88eff433983695be970ac3484)
+
+### Database & SQL
+
+16. [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/a20204368e9a477395e8fab6148f0af1)
 
 ---
 
